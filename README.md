@@ -4,7 +4,27 @@
 
 A responsive dashboard for fitness administrators to schedule training, assign clients and trainers, and track session status. Search by title or participant, filter by status, and edit or cancel a session without leaving the dashboard.
 
-[Quick start](#quick-start) · [Architecture](#architecture) · [Database](#database) · [REST API](#rest-api) · [Testing and CI](#testing-and-ci) · [Deployment](#deployment) · [Rollback](#rollback)
+[Quick start](#quick-start) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Database](#database) · [REST API](#rest-api) · [Testing and CI](#testing-and-ci) · [Deployment](#deployment) · [Rollback](#rollback)
+
+## Screenshots
+
+These screenshots use fictional clients, trainers and mobile numbers. A fresh installation starts with an empty schedule.
+
+### Session dashboard
+
+![Dashboard showing eight training sessions, four upcoming and two completed, with search, status filters and row actions](docs/screenshots/dashboard.png)
+
+### Session forms
+
+| Create a session | Edit a session |
+| --- | --- |
+| ![Create session dialog with Pilates fundamentals, a client, a trainer and a start time selected](docs/screenshots/create-session.png) | ![Edit session dialog with the existing Functional strength schedule and participant details](docs/screenshots/edit-session.png) |
+
+### Mobile view
+
+On smaller screens, each session has its own card with a status selector and View, Edit and Delete actions.
+
+<img src="docs/screenshots/mobile.png" width="390" alt="Mobile dashboard with summary cards, search, filters and session actions" />
 
 ## Quick start
 
