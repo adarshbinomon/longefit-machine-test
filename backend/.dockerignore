@@ -1,0 +1,14 @@
+# Only send the compiler inputs and migrations to Docker.
+**
+!package.json
+!package-lock.json
+!tsconfig.json
+!src/
+!src/**
+!migrations/
+!migrations/**
+src/tests
+**/.env*
+**/node_modules
+**/*.test.*
+**/*.spec.*

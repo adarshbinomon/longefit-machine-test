@@ -1,0 +1,39 @@
+# Local configuration and credentials
+.env*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials.json
+*.service-account.json
+.aws/
+.ssh/
+
+# Dependencies, generated output and test reports
+node_modules/
+.next/
+dist/
+build/
+out/
+coverage/
+.cache/
+.turbo/
+*.tsbuildinfo
+*.log
+playwright-report/
+test-results/
+
+# Local database files and backups
+pgdata/
+*.dump
+*.backup
+
+# Local workspace files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+/TASKS.md

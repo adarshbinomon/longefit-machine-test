@@ -1,0 +1,16 @@
+# Only send the application, public assets and build configuration.
+**
+!package.json
+!package-lock.json
+!tsconfig.json
+!next.config.ts
+!components.json
+!public/
+!public/**
+!src/
+!src/**
+src/tests
+**/.env*
+**/node_modules
+**/*.test.*
+**/*.spec.*
